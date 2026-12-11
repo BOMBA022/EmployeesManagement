@@ -47,6 +47,22 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRW1wbG95ZWVzL0luZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
+[/workspaces/EmployeesManagement/EmployeesManagement/Views/Functions/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRnVuY3Rpb25zL0NyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/EmployeesManagement/EmployeesManagement/Views/Functions/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRnVuY3Rpb25zL0RlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/EmployeesManagement/EmployeesManagement/Views/Functions/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRnVuY3Rpb25zL0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/EmployeesManagement/EmployeesManagement/Views/Functions/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRnVuY3Rpb25zL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
 [/workspaces/EmployeesManagement/EmployeesManagement/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
