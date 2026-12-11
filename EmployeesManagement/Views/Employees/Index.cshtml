@@ -6,9 +6,7 @@
 
 <h1>Lista de Empregados</h1>
 
-<a asp-action="Create" class="btn btn-success mb-3">
-    + Novo Empregado
-</a>
+<a asp-action="Create" class="btn btn-success mb-3">+ Novo Empregado</a>
 
 <table class="table table-striped">
     <thead>
@@ -30,17 +28,9 @@
                 <td>@empregado.Salario.ToString("C")</td>
                 <td>@empregado.DataAdmissao.ToString("dd-MM-yyyy")</td>
                 <td>
-                    <a asp-action="Edit"
-                       asp-route-id="@empregado.Id"
-                       class="btn btn-sm btn-outline-primary">
-                        Editar
-                    </a>
+                    <a asp-action="Edit" asp-route-id="@empregado.Id" class="btn btn-sm btn-outline-primary">Editar</a>
 
-                    <a asp-action="Delete"
-                       asp-route-id="@empregado.Id"
-                       class="btn btn-sm btn-outline-danger">
-                        Eliminar
-                    </a>
+                    <a asp-action="Delete" asp-route-id="@empregado.Id" class="btn btn-sm btn-outline-danger">Eliminar</a>
                 </td>
             </tr>
         }
